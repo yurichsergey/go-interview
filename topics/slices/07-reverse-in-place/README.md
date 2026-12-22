@@ -19,7 +19,7 @@ go test ./topics/slices/07-reverse-in-place
 - Use two indexes, one at the start and one at the end, and swap them while they move toward the middle.
 - The loop should stop when the indexes meet or cross.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

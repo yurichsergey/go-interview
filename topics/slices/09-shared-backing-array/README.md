@@ -20,7 +20,7 @@ Predict the three printed lines.
 
 Run it: `go run ./topics/slices/09-shared-backing-array`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

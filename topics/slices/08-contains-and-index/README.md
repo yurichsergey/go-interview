@@ -21,7 +21,7 @@ go test ./topics/slices/08-contains-and-index
 - Return as soon as you find a match. The first match is the one you need.
 - The standard library has `slices.Index` and `slices.Contains`. Write your own version first, then compare.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

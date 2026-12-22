@@ -22,7 +22,7 @@ go test ./topics/slices/26-subsets
 - Record the current path every time you enter a call. That gives every subset exactly once.
 - Think about what happens if you store `path` directly and it is changed later.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

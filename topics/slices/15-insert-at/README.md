@@ -20,7 +20,7 @@ go test ./topics/slices/15-insert-at
 - `copy` moves the tail right. Be careful about which range you copy from and to.
 - Then write `v` at index `i`.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

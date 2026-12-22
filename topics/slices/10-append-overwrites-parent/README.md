@@ -21,7 +21,7 @@ Predict all four lines. Which `append` writes into `s`, and which one does not?
 
 Run it: `go run ./topics/slices/10-append-overwrites-parent`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

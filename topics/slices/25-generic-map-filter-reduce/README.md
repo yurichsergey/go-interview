@@ -28,7 +28,7 @@ go test ./topics/slices/25-generic-map-filter-reduce
 - In `Map`, you know the output length in advance, so `make` with a capacity saves reallocations.
 - Start `Reduce` with `acc := init`. What should an empty slice return?
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

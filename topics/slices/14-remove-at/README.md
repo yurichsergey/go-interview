@@ -23,7 +23,7 @@ go test ./topics/slices/14-remove-at
 - Removing the last element needs no shifting, so handle it the same way.
 - The shorter slice is a re-slice, for example `s[:len(s)-1]`.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

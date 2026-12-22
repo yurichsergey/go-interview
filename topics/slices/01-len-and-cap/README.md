@@ -16,7 +16,7 @@ What does the program print? Why does `cap` stay the same after `append`?
 
 Run it: `go run ./topics/slices/01-len-and-cap`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

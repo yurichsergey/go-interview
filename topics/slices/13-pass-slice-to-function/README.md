@@ -25,7 +25,7 @@ Predict both lines. Which changes made inside `modify` are visible in `main`?
 
 Run it: `go run ./topics/slices/13-pass-slice-to-function`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

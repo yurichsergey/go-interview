@@ -22,7 +22,7 @@ go test ./topics/slices/16-filter-in-place
 - Read `v` before you write to `s[n]`. Think about whether `n` can ever be bigger than the index you are reading.
 - The result is `s[:n]`.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

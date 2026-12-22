@@ -21,7 +21,7 @@ Predict the three printed lines.
 
 Run it: `go run ./topics/slices/11-full-slice-expression`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

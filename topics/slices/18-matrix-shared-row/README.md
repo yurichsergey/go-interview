@@ -25,7 +25,7 @@ Predict both printed lines. Why does the first grid change in every row?
 
 Run it: `go run ./topics/slices/18-matrix-shared-row`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

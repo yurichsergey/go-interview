@@ -24,7 +24,7 @@ Predict every line, paying special attention to `d`.
 
 Run it: `go run ./topics/slices/03-slice-expressions`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

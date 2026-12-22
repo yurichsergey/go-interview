@@ -24,7 +24,7 @@ go test ./topics/slices/27-move-zeroes
 - After the copy, every position from `n` onward must hold `0`. Do you need a second pass for that?
 - Think about why a single write per element is enough.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

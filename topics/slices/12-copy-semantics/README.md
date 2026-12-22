@@ -24,7 +24,7 @@ Predict the three printed lines. What does `copy` return, and what happens when 
 
 Run it: `go run ./topics/slices/12-copy-semantics`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

@@ -31,7 +31,7 @@ go test ./topics/slices/24-generic-stack
 - Read the top value into a local variable, set the slot to `zero`, then shrink with `s.items[:last]`.
 - The test looks at `s.items[:2][1]` after a `Pop`. Think about why that slot is still reachable even though `len` is now 1.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

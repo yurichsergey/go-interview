@@ -23,7 +23,7 @@ go test ./topics/slices/20-rotate
 - Reversing parts of a slice gives a rotation. Reverse the first `len-k` elements, reverse the last `k`, then reverse the whole slice.
 - You can write a small `reverse` helper, or reuse the logic from exercise 07.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

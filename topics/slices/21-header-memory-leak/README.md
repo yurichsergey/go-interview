@@ -39,7 +39,7 @@ go test ./topics/slices/21-header-memory-leak
 - `make([]byte, n)` followed by `copy` gives you a fresh array of exactly `n` bytes.
 - `slices.Clone` and `append` can round capacity up to a size class (see exercise 05). Check `cap` in the test before you rely on them.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

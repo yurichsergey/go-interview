@@ -22,7 +22,7 @@ go test ./topics/slices/22-chunk
 - The end of a chunk is `min(start+n, len(s))`. `min` is a builtin since Go 1.21.
 - A 3-index slice `s[start:end:end]` sets `cap` to `end - start`, which is the length.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

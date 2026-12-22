@@ -24,7 +24,7 @@ The tests fail until you implement the functions.
 - A `for _, n := range nums` loop visits every element.
 - For `Max`, start from the first element, then compare the rest. Think about what to do when the slice is empty.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

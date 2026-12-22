@@ -21,7 +21,7 @@ What is printed on each of the four lines?
 
 Run it: `go run ./topics/slices/02-nil-vs-empty`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

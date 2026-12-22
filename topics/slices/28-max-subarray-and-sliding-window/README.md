@@ -21,7 +21,7 @@ go test ./topics/slices/28-max-subarray-and-sliding-window
 - **MaxSlidingWindow:** keep a deque of indexes. Drop smaller values from its back when a new value arrives, and drop indexes that have left the window from its front.
 - Store indexes, not values, so you can tell when an element has left the window.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

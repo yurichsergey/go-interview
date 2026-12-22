@@ -20,7 +20,10 @@ for i := range nums {
 }
 fmt.Println(nums)
 
-users := []User{{"Ann"}, {"Bob"}}
+users := []User{
+	{Name: "Ann"},
+	{Name: "Bob"},
+}
 for _, u := range users {
 	u.Name = "changed"
 }
@@ -31,7 +34,7 @@ Predict the three printed lines.
 
 Run it: `go run ./topics/slices/04-range-copies-values`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

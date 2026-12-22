@@ -30,7 +30,7 @@ Predict both lines. What would they print before Go 1.22?
 
 Run it: `go run ./topics/slices/19-loop-variable-capture`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 ```text

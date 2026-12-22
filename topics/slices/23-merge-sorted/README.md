@@ -23,7 +23,7 @@ go test ./topics/slices/23-merge-sorted
 - When one input runs out, the other one's remaining elements are already sorted. Append them all.
 - Allocate the result once with `make([]int, 0, len(a)+len(b))`.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

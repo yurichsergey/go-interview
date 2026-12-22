@@ -22,7 +22,7 @@ go test ./topics/slices/17-dedup-sorted
 - Keep a counter `n` for the number of kept values, as in exercise 16.
 - Start at index 1, since the first element is always kept.
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 **Explanation**

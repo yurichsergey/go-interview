@@ -22,7 +22,7 @@ Which `len` values trigger a reallocation? Why are the capacities not always exa
 
 Run it: `go run ./topics/slices/05-append-growth`
 
-<details>
+<details markdown="1">
 <summary>Answer</summary>
 
 Output from Go 1.26.1 (exact numbers can differ between Go versions):

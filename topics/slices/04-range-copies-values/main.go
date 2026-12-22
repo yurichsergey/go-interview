@@ -19,7 +19,10 @@ func main() {
 	}
 	fmt.Println(nums)
 
-	users := []User{{"Ann"}, {"Bob"}}
+	users := []User{
+		{Name: "Ann"},
+		{Name: "Bob"},
+	}
 	for _, u := range users {
 		u.Name = "changed"
 	}
