@@ -5,6 +5,7 @@ Practice material for Go interviews.
 ## Topics
 
 - [Slices](topics/slices/): 28 exercises, from easy to hard. Each one is either "predict the output" or "implement the function". Answers are in collapsible blocks.
+- [Maps](topics/maps/): 28 exercises, from easy to hard. Same format as slices, with the same predict and implement types. Covers nil maps, comma-ok, iteration order, struct and array keys, concurrency, and an LRU cache.
 
 ## Running the exercises
 
