@@ -11,6 +11,7 @@ func main() {
 	visited[Point{1, 2}] = true
 	fmt.Println(visited[Point{1, 2}], visited[Point{2, 1}])
 
-	grid := map[[2]int]string{{0, 0}: "origin"}
+	grid := map[[2]int]string{}
+	grid[[2]int{0, 0}] = "origin"
 	fmt.Println(grid[[2]int{0, 0}], len(grid))
 }
