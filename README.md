@@ -8,7 +8,7 @@ Practice material for Go interviews.
 - [Maps](topics/maps/): 22 exercises, from easy to hard. Same format as slices. Covers nil maps, comma-ok, iteration order, struct and array keys, concurrency, and a sync.Map vs mutex comparison.
 - [Interfaces](topics/interfaces/): 25 exercises, from easy to hard. Covers method sets, nil interfaces, type assertions, `any`, `errors.As`, and `io` interfaces.
 - [LeetCode-style](topics/leetcode/): 13 algorithm puzzles in three difficulty tiers (easy, medium, hard). Each folder is named with its LeetCode number.
-- [Concurrency](topics/concurrency/): chapters on goroutines, channels, WaitGroup, context, the scheduler and mutex. Goroutines, channels, WaitGroup and Once, context, and the scheduler (20 exercises each) are done; the mutex chapter is in progress.
+- [Concurrency](topics/concurrency/): chapters on goroutines, channels, WaitGroup, context, the scheduler and mutex. Goroutines, channels, WaitGroup and Once, context, scheduler, and mutex (20 exercises each) are done.
 
 ## Running the exercises
 
