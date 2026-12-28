@@ -1,13 +1,15 @@
 # Go Maps — Exercises
 
-28 exercises on maps in Go, from easy to hard. Each exercise is its own folder with a `README.md` that holds the question and a collapsible answer.
+22 exercises on maps in Go, from easy to hard. Each exercise is its own folder with a `README.md` that holds the question and a collapsible answer.
 
 There are two kinds of exercise:
 
 - **Predict the output** — read the code, predict what it prints, then run it with `go run` to check. The answer is in the README.
 - **Implement** — fill in the stub in `maps.go`, then run `go test` until it passes. A reference solution is in `solution.go`.
 
-Exercise 21 is a mix of both: predict what goes wrong with a shared map, then implement a safe version.
+Exercise 19 is a mix of both: predict what goes wrong with a shared map, then implement a safe version.
+
+LeetCode-style puzzles that use maps (two sum, anagram groups, LRU cache and others) are in their own block, [`topics/leetcode`](../leetcode/).
 
 ## Exercises
 
@@ -34,25 +36,19 @@ Exercise 21 is a mix of both: predict what goes wrong with a shared map, then im
 | 12 | [Deleting while you range](12-delete-during-range/) | Predict |
 | 13 | [Adding to a map while you range](13-insert-during-range/) | Predict |
 | 14 | [Group by a key](14-group-by/) | Implement |
-| 15 | [Two sum](15-two-sum/) | Implement |
-| 16 | [Set operations](16-set-operations/) | Implement |
-| 17 | [Merge two maps](17-merge-maps/) | Implement |
-| 18 | [Which types can be map keys?](18-struct-and-array-keys/) | Predict |
-| 19 | [Interface and NaN keys](19-interface-and-nan-keys/) | Predict |
-| 20 | [Anagram groups](20-anagram-groups/) | Implement |
+| 15 | [Set operations](15-set-operations/) | Implement |
+| 16 | [Merge two maps](16-merge-maps/) | Implement |
+| 17 | [Which types can be map keys?](17-struct-and-array-keys/) | Predict |
+| 18 | [Interface keys and NaN keys](18-interface-and-nan-keys/) | Predict |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 21 | [Concurrent map writes](21-concurrent-map-access/) | Implement |
-| 22 | [A cache with a mutex, and when to use sync.Map](22-sync-map-vs-mutex/) | Implement |
-| 23 | [LRU cache](23-lru-cache/) | Implement |
-| 24 | [Generic map helpers and a set](24-generic-keys-values-set/) | Implement |
-| 25 | [Longest substring without repeats](25-longest-unique-substring/) | Implement |
-| 26 | [Count subarrays with sum k](26-subarray-sum-equals-k/) | Implement |
-| 27 | [Top k most frequent values](27-top-k-frequent/) | Implement |
-| 28 | [An inverted index](28-inverted-index/) | Implement |
+| 19 | [Concurrent map writes](19-concurrent-map-access/) | Predict, then implement |
+| 20 | [A cache with a mutex, and when to use sync.Map](20-sync-map-vs-mutex/) | Implement |
+| 21 | [Generic map helpers and a set](21-generic-keys-values-set/) | Implement |
+| 22 | [An inverted index](22-inverted-index/) | Implement |
 
 ## Running
 

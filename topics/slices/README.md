@@ -1,11 +1,13 @@
 # Go Slices — Exercises
 
-28 exercises on slices in Go, from easy to hard. Each exercise is its own folder with a `README.md` that holds the question and a collapsible answer.
+22 exercises on slices in Go, from easy to hard. Each exercise is its own folder with a `README.md` that holds the question and a collapsible answer.
 
 There are two kinds of exercise:
 
 - **Predict the output** — read the code, predict what it prints, then run it with `go run` to check. The answer is in the README.
 - **Implement** — fill in the stub in `slices.go`, then run `go test` until it passes. A reference solution is in `solution.go`.
+
+LeetCode-style puzzles are in their own block, [`topics/leetcode`](../leetcode/).
 
 ## Exercises
 
@@ -34,23 +36,17 @@ There are two kinds of exercise:
 | 14 | [Remove an element at an index](14-remove-at/) | Implement |
 | 15 | [Insert an element at an index](15-insert-at/) | Implement |
 | 16 | [Filter in place](16-filter-in-place/) | Implement |
-| 17 | [Remove duplicates from a sorted slice](17-dedup-sorted/) | Implement |
-| 18 | [Building a 2D slice: the shared-row bug](18-matrix-shared-row/) | Predict |
-| 19 | [Loop variables and closures](19-loop-variable-capture/) | Predict |
-| 20 | [Rotate a slice in place](20-rotate/) | Implement |
+| 17 | [Building a 2D slice: the shared-row bug](17-matrix-shared-row/) | Predict |
+| 18 | [Loop variables and closures](18-loop-variable-capture/) | Predict |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 21 | [The sub-slice that keeps a huge array alive](21-header-memory-leak/) | Implement |
-| 22 | [Split a slice into chunks](22-chunk/) | Implement |
-| 23 | [Merge two sorted slices](23-merge-sorted/) | Implement |
-| 24 | [A generic stack that does not leak](24-generic-stack/) | Implement |
-| 25 | [Generic Map, Filter and Reduce](25-generic-map-filter-reduce/) | Implement |
-| 26 | [Subsets (power set) by backtracking](26-subsets/) | Implement |
-| 27 | [Move zeroes to the end](27-move-zeroes/) | Implement |
-| 28 | [Maximum subarray and sliding-window maximum](28-max-subarray-and-sliding-window/) | Implement |
+| 19 | [The sub-slice that keeps a huge array alive](19-header-memory-leak/) | Implement |
+| 20 | [Split a slice into chunks](20-chunk/) | Implement |
+| 21 | [A generic stack that does not leak](21-generic-stack/) | Implement |
+| 22 | [Generic Map, Filter and Reduce](22-generic-map-filter-reduce/) | Implement |
 
 ## Running
 

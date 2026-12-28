@@ -4,8 +4,10 @@ Practice material for Go interviews.
 
 ## Topics
 
-- [Slices](topics/slices/): 28 exercises, from easy to hard. Each one is either "predict the output" or "implement the function". Answers are in collapsible blocks.
-- [Maps](topics/maps/): 28 exercises, from easy to hard. Same format as slices, with the same predict and implement types. Covers nil maps, comma-ok, iteration order, struct and array keys, concurrency, and an LRU cache.
+- [Slices](topics/slices/): 22 exercises, from easy to hard. Each one is either "predict the output" or "implement the function". Answers are in collapsible blocks.
+- [Maps](topics/maps/): 22 exercises, from easy to hard. Same format as slices. Covers nil maps, comma-ok, iteration order, struct and array keys, concurrency, and a sync.Map vs mutex comparison.
+- [Interfaces](topics/interfaces/): 25 exercises, from easy to hard. Covers method sets, nil interfaces, type assertions, `any`, `errors.As`, and `io` interfaces.
+- [LeetCode-style](topics/leetcode/): 13 algorithm puzzles in three difficulty tiers (easy, medium, hard). Each folder is named with its LeetCode number.
 
 ## Running the exercises
 
