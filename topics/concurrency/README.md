@@ -10,5 +10,5 @@ Exercises on concurrency in Go, organised by topic. Each chapter is its own fold
 | [Channels](channels/) | 20 | Done |
 | [WaitGroup and Once](waitgroup/) | 20 | Done |
 | [Context](context/) | 20 | Done |
-| Scheduler | — | To do |
+| [Scheduler](scheduler/) | 20 | Done |
 | Mutex | — | To do |
