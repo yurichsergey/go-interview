@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `Collect(in <-chan int, stop <-chan struct{}) []int`. It reads values from `in` and returns them in order. It stops when either:

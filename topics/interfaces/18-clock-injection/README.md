@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 Code that calls `time.Now()` directly is hard to test, because the result changes every time you run it. The fix is to depend on an interface. In `interfaces.go`, implement:

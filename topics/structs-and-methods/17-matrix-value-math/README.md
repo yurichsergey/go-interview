@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 A `Matrix` is a `[2][2]int` array. Arrays are values, so `a := b` copies all four numbers. In `structs.go`, implement:

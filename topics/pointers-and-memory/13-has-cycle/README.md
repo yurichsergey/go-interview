@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 A linked list can loop back on itself, and then walking it never ends. In `memory.go`, implement `HasCycle(head *Node) bool`. It returns `true` when following `Next` from `head` reaches a node that was already visited.

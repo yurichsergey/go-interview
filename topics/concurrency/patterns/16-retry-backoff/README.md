@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `RetryBackoff(attempts int, base time.Duration, f func() error) error`. It calls `f` until it succeeds, waiting longer between tries:

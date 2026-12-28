@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `MaxArea(height []int) int`. Line `i` stands at `x = i` with height `height[i]`. Choose two lines. The water they hold is the distance between them times the shorter height. Return the largest possible area.

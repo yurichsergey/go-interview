@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `CanFinish(numCourses int, prerequisites [][2]int) bool`. Courses are numbered `0` to `numCourses-1`. The pair `[a, b]` means course `b` must be taken before course `a`. Return `true` when every course can be taken, which means the prerequisites have no cycle.

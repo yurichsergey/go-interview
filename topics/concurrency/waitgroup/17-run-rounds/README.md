@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 Some jobs need a barrier: every worker must finish step 1 before any worker starts step 2. In `waitgroup.go`, implement:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 `Pair[A, B]` holds one value of each type. In `generics.go`, implement `Zip[A, B any](as []A, bs []B) []Pair[A, B]`:

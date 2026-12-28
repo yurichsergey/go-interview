@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 A least-recently-used (LRU) cache holds a fixed number of entries. When it is full and a new key arrives, it drops the entry that was used least recently. In `leetcode.go`, implement:

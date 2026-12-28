@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `Merge(intervals [][2]int) [][2]int`. An interval is `[start, end]`. Merge every pair that overlaps or touches, and return the merged intervals sorted by start.

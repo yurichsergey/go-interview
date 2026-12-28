@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 A `Shape` is any type with an `Area() float64` method. The types `Rectangle` and `Circle` already exist. In `interfaces.go`, implement:

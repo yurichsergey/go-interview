@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 In `structs.go`, build a server with optional settings. This is the functional options pattern, used by many Go libraries.

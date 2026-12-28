@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `Trap(height []int) int`. Each entry is a bar of width 1. Return how much water the bars hold after rain. Water sits in a dip only up to the lower of the tallest bars on its left and right.

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `SafeClose(ch chan int) (err error)`. It closes `ch`, but it returns an error instead of crashing the program:

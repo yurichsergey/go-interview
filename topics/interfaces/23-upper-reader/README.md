@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 `io.Reader` is an interface with one method, `Read(p []byte) (n int, err error)`. Many programs read through wrappers like this one, such as `bufio`, `gzip` and `io.LimitReader`. In `interfaces.go`, implement:

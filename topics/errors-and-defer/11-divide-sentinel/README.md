@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 Go has no exceptions. Functions return an error, and a sentinel error is a package-level value that callers compare against. In `errors.go`, implement:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 Data from JSON or other dynamic sources often arrives as nested `[]any` values. In `interfaces.go`, implement:

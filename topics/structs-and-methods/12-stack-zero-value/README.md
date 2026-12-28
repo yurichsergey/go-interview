@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 In `structs.go`, implement a last-in, first-out stack of ints. `var s Stack` must be a working empty stack.

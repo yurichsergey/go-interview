@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 In `stdlib.go`, implement `ExactTotal(data []byte) (string, error)`. It reads the `total` value from a JSON object and returns it as the exact text from the input.

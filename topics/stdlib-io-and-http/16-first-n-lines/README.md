@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 In `stdlib.go`, implement `FirstN(r io.Reader, n int) ([]string, error)`. It returns up to `n` lines from the reader, without their newlines.

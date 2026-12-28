@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+
 ## Task
 
 In `tests.go`, implement `Stats(xs []float64) (min, max, mean float64)`. It returns the smallest value, the largest value and the average. For an empty slice, all three are `0`.

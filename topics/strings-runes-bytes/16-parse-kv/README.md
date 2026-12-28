@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 Config files often hold lines like `name = Ann`. In `strings.go`, implement `ParseKV(line string) (key, value string, ok bool)`:

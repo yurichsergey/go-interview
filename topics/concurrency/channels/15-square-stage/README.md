@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [channels.go](channels.go) · [channels_test.go](channels_test.go)
+
 ## Task
 
 A pipeline is a chain of stages. Each stage reads from one channel and writes to the next. In `channels.go`, implement:

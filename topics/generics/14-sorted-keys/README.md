@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 Maps have no order, so printing one can give a different order each time. In `generics.go`, implement `SortedKeys[K cmp.Ordered, V any](m map[K]V) []K`. It returns the keys of `m` in ascending order.

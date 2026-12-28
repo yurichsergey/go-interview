@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `RunTicks(d time.Duration, n int, f func(int))`. It calls `f(0)`, then `f(1)`, up to `f(n-1)`, with one call per tick of a ticker that fires every `d`.

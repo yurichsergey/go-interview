@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `Search(nums []int, target int) int`. `nums` is sorted in ascending order with no duplicates. Return the index of `target`, or `-1` when it is missing. The run time must be O(log n).

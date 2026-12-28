@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `DrainAll(in <-chan int, workers int, f func(int))`. It calls `f` for every value from `in`, using `workers` goroutines at once:

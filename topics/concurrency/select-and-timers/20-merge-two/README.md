@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `Merge(a, b <-chan int) <-chan int`. It returns one channel that carries every value from `a` and `b`:

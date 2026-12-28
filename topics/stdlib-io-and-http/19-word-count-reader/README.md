@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 In `stdlib.go`, implement `WordCount(r io.Reader) (int, error)`. It counts the words in the reader. Words are separated by any white space, including newlines, and runs of white space count as one separator.

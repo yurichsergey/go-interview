@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 `WaitGroup.Wait` has no timeout. In `waitgroup.go`, implement:

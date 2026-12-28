@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Predict the problem, then implement
 
+**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+
 ## Scenario
 
 A parser reads a 100 MB file into `data []byte`. It needs only the first 4 bytes (a file header) and keeps them in a long-lived struct:

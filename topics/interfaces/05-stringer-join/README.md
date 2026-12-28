@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 `fmt.Stringer` is the interface with one method, `String() string`. Many standard types implement it, and so can yours. In `interfaces.go`, implement:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement bank accounts where each account has its own lock, and a transfer locks both accounts.

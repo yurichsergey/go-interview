@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 Starting a goroutine for every task can overload a server or a database. In `waitgroup.go`, implement:

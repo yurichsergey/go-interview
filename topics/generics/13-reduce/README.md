@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 In `generics.go`, implement `Reduce[T, A any](xs []T, init A, f func(A, T) A) A`. It folds a slice into one value.

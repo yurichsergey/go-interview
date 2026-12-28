@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `FirstError(tasks []func() error) error`. It runs every task at the same time, waits for all of them, and returns an error:

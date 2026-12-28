@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 A database column can be `NULL`. The `database/sql` package reports that as a `sql.NullString`, with a `Valid` flag. Many APIs prefer a `*string`, where `nil` means no value. In `stdlib.go`, implement `NullToPtr(n sql.NullString) *string`:

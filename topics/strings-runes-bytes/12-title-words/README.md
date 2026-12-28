@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 In `strings.go`, implement `TitleWords(s string) string`. It upper-cases the first letter of each word and leaves the rest of each word alone.

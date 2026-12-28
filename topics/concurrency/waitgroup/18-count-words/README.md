@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 In `waitgroup.go`, implement:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 A queue returns values in the order they were added. In `generics.go`, implement a generic `Queue[T any]`. `var q Queue[string]` must be a working empty queue, so you do not need a constructor.

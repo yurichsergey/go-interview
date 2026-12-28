@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 In `memory.go`, implement `Swap(a, b *int)`. It exchanges the values that `a` and `b` point to, so the variables they point to swap their numbers. The pointers themselves do not change.

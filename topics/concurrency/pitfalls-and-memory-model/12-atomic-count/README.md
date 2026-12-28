@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `AtomicCount(n, workers int) int64`. It adds 1 to a shared counter `n` times, spread across `workers` goroutines, and returns the final count, which must be `n`.

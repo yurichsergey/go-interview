@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+
 ## Task
 
 In `slices.go`, implement a generic stack on top of a slice.

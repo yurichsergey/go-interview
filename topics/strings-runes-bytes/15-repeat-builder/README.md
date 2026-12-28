@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 In `strings.go`, implement `Repeat(s string, n int) string`. It returns `s` repeated `n` times. For `n` of `0` or less, return `""`.

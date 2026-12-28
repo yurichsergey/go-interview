@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `IsAnagram(s, t string) bool`. Return `true` when `t` is made of the same bytes as `s`, with the same count of each, in any order. Two empty strings are anagrams.

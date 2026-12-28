@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `MaxProfit(prices []int) int`. `prices[i]` is the price on day `i`. You buy on one day and sell on a later day. Return the largest profit you can make, or `0` if no sale makes a profit.

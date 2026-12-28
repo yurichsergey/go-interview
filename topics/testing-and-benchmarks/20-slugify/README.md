@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+
 ## Task
 
 In `tests.go`, implement `Slugify(title string) string`, which turns a title into a URL slug:

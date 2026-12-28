@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement `Repeat(f func(int) int, n int) func(int) int`. It returns a new function. Calling that function with `x` applies `f` to `x` a total of `n` times.

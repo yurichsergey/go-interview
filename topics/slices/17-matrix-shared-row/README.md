@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Predict the output, then fix
 
+**Files:** [folder](./) · [main.go](main.go)
+
 ## Question
 
 ```go

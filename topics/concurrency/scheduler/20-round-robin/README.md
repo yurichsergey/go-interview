@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [scheduler.go](scheduler.go) · [scheduler_test.go](scheduler_test.go)
+
 ## Task
 
 In `scheduler.go`, build a tiny cooperative scheduler. Each task is a function that calls `yield(label)` to record one step and pause. Only one task runs at a time.

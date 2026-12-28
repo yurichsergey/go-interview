@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 A notifier is an interface with one method, `Notify(msg string) error`. Each one can fail on its own. In `interfaces.go`, implement:

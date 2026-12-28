@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 In `generics.go`, implement `MinOf[T cmp.Ordered](xs []T) (T, bool)`. It returns the smallest value in `xs`.

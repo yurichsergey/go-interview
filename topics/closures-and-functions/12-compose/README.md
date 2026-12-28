@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement `Compose(fs ...func(int) int) func(int) int`. It returns a function that applies every function in `fs`, from left to right. The output of one is the input of the next.

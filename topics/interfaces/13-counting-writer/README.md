@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 `io.Writer` is an interface with one method, `Write(p []byte) (n int, err error)`. Wrapping a writer with another writer is a common pattern. In `interfaces.go`, implement:

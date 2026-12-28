@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 `append(a, b...)` can write into the array of `a` when there is room, which the caller may not expect. In `memory.go`, implement `Concat(a, b []int) []int`. It returns a new slice with the values of `a` followed by the values of `b`.

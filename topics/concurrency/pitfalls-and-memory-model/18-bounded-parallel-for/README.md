@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `BoundedParallel(items []int, limit int, f func(int))`. It calls `f` for every item, with no more than `limit` calls running at once:

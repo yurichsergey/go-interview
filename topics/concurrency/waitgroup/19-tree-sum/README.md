@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 In `waitgroup.go`, the `Node` type is a tree: each node has a value and a list of children. Implement:

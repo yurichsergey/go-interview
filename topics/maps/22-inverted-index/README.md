@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+
 ## Task
 
 A search engine stores, for each word, the documents that contain it. This is an inverted index. In `maps.go`, implement:

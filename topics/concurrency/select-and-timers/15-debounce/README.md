@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `Debounce(in <-chan int, quiet time.Duration) <-chan int`. A search box sends a value on every key press, and only the final text matters. Debounce does this for a stream:

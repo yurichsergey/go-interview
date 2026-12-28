@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 In `strings.go`, implement `IsPalindrome(s string) bool`. It reports whether `s` reads the same forwards and backwards, with these rules:

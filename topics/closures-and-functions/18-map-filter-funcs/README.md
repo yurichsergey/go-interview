@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement two functions that take a function as a parameter:

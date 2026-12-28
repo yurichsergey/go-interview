@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `FindKthLargest(nums []int, k int) int`. Return the `k`-th largest value in `nums`, counting duplicates. In `[3 2 3 1 2 4 5 5 6]`, the 4th largest is `4`.

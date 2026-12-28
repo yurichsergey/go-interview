@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 Some code, such as a program's startup, cannot go on when a call fails. A `Must` helper turns the error into a panic, so the code stays short. In `errors.go`, implement the generic function:

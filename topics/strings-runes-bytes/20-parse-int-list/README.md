@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 A string such as `"1, 2,3"` holds several numbers. In `strings.go`, implement `ParseInts(s string) ([]int, error)`:

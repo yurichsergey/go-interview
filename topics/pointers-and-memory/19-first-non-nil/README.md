@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 Optional settings are often passed as pointers, where `nil` means "not set". In `memory.go`, implement `FirstNonNil(ps ...*int) *int`. It returns the first pointer in `ps` that is not `nil`.

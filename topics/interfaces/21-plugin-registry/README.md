@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 A registry lets code add behaviour at run time without knowing the concrete types. Each plugin is an interface value stored under its name. In `interfaces.go`, implement:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 When a function has several resources to close, stopping at the first error leaves the rest open. In `errors.go`, implement `CloseAll(cs ...io.Closer) error`:

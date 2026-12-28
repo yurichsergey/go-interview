@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 Exercise 17 counted bytes. Counting characters needs a `range` over the string. In `strings.go`, implement `RuneCounts(s string) map[rune]int`. It returns how many times each character occurs in `s`.

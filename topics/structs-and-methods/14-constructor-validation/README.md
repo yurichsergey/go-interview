@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 In `structs.go`, implement `NewUser(name, email string) (*User, error)`. It is the only way the code should create a `User`, so it checks the input first.

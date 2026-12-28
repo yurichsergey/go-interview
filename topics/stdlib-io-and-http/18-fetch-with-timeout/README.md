@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 A network call can hang, so a client needs a timeout and a way to cancel. In `stdlib.go`, implement `FetchBody(ctx context.Context, url string) (string, error)`:

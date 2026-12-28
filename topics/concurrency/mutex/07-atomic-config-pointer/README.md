@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement a holder for a config that readers use without a lock. A writer replaces the whole config at once.

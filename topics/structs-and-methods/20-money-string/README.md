@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 Money is stored as a whole number of cents, so `Cents` is an `int64` type. In `structs.go`, implement `(c Cents) String() string` so that it formats the amount in dollars and cents:

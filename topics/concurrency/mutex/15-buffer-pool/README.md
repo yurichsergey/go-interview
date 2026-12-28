@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement a pool of `*bytes.Buffer` values, to save allocations in code that formats many messages.

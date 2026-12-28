@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 A linked list is a chain of nodes, each pointing to the next. The stub declares the generic `List[T]` and its `node[T]` type. In `generics.go`, implement:

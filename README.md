@@ -40,6 +40,7 @@ Each topic is a folder of numbered exercises, `topics/<topic>/NN-kebab-name/`, w
 - **Predict the output:** a `main.go` in `package main`, and a `README.md` with a `## Question` section, the program, and a collapsible `<details markdown="1">` answer. The answer holds the exact output in a ```` ```text ```` block, then an explanation.
 - **Implement:** a `README.md` (Task, Run the tests, Hints, Answer), a stub file with `//go:build !solution` and `// TODO: implement` bodies, a `_test.go` file with no build tag, and a `solution.go` with `//go:build solution`.
 - The README header is `# NN — Title`, then `**Difficulty:** X · **Type:** Predict the output` or `Implement`.
+- Under the header, add a `**Files:**` line with relative links to the folder and to the files you edit: `main.go` for a predict exercise, or the stub and `_test.go` for an implement exercise. Leave out `solution.go`.
 
 Before you commit a new exercise:
 

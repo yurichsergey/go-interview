@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+
 ## Task
 
 Run-length encoding replaces a run of one letter with its length and the letter. In `tests.go`, implement two functions:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+
 ## Task
 
 In `tests.go`, implement `Clamp(x, lo, hi int) int`. It limits `x` to the range from `lo` to `hi`:

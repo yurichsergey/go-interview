@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 A common pattern is to log when a function starts and when it ends. `defer` makes the second part automatic, as long as the first part runs right away. In `errors.go`, implement:

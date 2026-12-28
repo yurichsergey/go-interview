@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 A sentinel error says only that something went wrong. A typed error can carry details, such as which field failed. In `errors.go`, implement:

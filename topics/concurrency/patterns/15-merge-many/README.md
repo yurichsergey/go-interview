@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `Merge(chans ...<-chan int) <-chan int`. It forwards every value from every input channel to one output channel:

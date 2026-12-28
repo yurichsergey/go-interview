@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [goroutines.go](goroutines.go) · [goroutines_test.go](goroutines_test.go)
+
 ## Task
 
 In `goroutines.go`, implement:

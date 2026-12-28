@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Predict the problem, then implement
 
+**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+
 ## Scenario
 
 A web handler counts page views in a shared map. Every request runs in its own goroutine:

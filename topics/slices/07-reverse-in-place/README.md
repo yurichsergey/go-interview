@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+
 ## Task
 
 In `slices.go`, implement `Reverse(s []int)`, which reverses the elements of `s` **in place**. It returns nothing and must not allocate a new slice.

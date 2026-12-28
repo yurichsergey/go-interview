@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `LengthOfLIS(nums []int) int`. Return the length of the longest strictly increasing subsequence. A subsequence keeps the original order but may skip values.

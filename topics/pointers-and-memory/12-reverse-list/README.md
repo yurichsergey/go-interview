@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 In `memory.go`, the stub defines `Node`, a list element with a `Val` and a `Next` pointer. Implement `Reverse(head *Node) *Node`. It reverses the list by changing the `Next` pointers, so no new nodes are created. It returns the new head.

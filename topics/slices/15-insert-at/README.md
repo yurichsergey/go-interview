@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+
 ## Task
 
 In `slices.go`, implement `InsertAt(s []int, i int, v int) []int`. It inserts `v` at index `i` and shifts the elements from `i` onward one position to the right. Assume `0 <= i <= len(s)`. Return the new slice.

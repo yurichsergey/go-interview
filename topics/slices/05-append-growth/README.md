@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Predict the output (pattern)
 
+**Files:** [folder](./) · [main.go](main.go)
+
 ## Question
 
 The program below appends 2000 integers one at a time and prints a line every time `cap` changes.

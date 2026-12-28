@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `CoinChange(coins []int, amount int) int`. You have an unlimited number of each coin. Return the fewest coins that add up to `amount`, or `-1` when no combination works. An amount of `0` needs `0` coins.

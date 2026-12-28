@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `LongestConsecutive(nums []int) int`. Return the length of the longest run of consecutive integers that all appear in `nums`. The order of `nums` does not matter, and duplicates do not count twice.

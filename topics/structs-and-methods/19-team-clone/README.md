@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 Exercise 05 showed that copying a struct copies the slice header, not the array behind it. In `structs.go`, implement `(t Team) Clone() Team`, which returns a copy that is fully independent of `t`:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+
 ## Task
 
 In `tests.go`, implement `Squares(n int) []int`. It returns the squares of `0` to `n-1`, in order. `Squares(4)` is `[0 1 4 9]`. For `n` of `0` or less, return an empty slice.

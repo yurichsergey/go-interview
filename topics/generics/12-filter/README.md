@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 In `generics.go`, implement `Filter[T any](xs []T, keep func(T) bool) []T`. It returns the elements of `xs` for which `keep` returns `true`, in their original order.

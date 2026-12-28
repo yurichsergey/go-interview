@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 A batch job should not stop at the first bad item. It should parse everything it can and report all the failures. In `errors.go`, implement `ParseAll(inputs []string) ([]int, error)`:

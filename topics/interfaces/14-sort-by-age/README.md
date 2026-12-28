@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 `sort.Sort` works on any type that implements `sort.Interface`, which has three methods: `Len() int`, `Less(i, j int) bool` and `Swap(i, j int)`. In `interfaces.go`, implement:

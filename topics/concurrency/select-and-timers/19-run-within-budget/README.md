@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `RunWithBudget(tasks []func(), budget time.Duration) int`. It runs the tasks one after another, and it stops starting new tasks once the budget has passed:

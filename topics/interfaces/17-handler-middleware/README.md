@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 This exercise uses the middleware pattern from `net/http`. A `Handler` takes a request and returns a response. A `Middleware` takes a handler and returns a new handler that does something extra before or after calling it. In `interfaces.go`, implement:

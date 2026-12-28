@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 A slice shares its array with other slices, so changing the array in place is sometimes the cheapest way to filter. In `memory.go`, implement `FilterInPlace(s []int, keep func(int) bool) []int`:

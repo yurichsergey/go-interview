@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 Many requests for the same expensive value at the same time should make one call, not many. In `patterns.go`, implement `(g *Group) Do(key string, fn func() int) int`:

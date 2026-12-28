@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 A library that calls user code should not crash the whole program when that code panics. In `errors.go`, implement `SafeCall(f func()) (err error)`:

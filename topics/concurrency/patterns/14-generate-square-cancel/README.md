@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement two pipeline stages. Each one takes a `done` channel, and stops early when `done` is closed:

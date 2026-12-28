@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `FirstOfTwo(a, b <-chan string) string`. It returns the first value that arrives on either channel. If nothing arrives, it waits.

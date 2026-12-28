@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `WithTimeout(f func() int, d time.Duration) (int, error)`. It runs `f` and returns its result, unless `f` takes longer than `d`:

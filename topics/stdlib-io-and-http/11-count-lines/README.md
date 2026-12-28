@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [stdlib.go](stdlib.go) · [stdlib_test.go](stdlib_test.go)
+
 ## Task
 
 In `stdlib.go`, implement `CountLines(r io.Reader) (int, error)`. It counts the lines the reader gives.

@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement a first-in, first-out queue of ints with a fixed capacity. `Put` waits while the queue is full, and `Get` waits while it is empty.

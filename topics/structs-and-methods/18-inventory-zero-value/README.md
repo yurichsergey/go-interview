@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 `Inventory` keeps counts in a map. In `structs.go`, implement the three methods. `var inv Inventory` must work with no constructor, so the map may still be `nil` when the first item is added.

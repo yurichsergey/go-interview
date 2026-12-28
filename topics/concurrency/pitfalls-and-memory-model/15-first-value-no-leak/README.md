@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `FirstValue(fns ...func() int) int`. It runs all the functions at once and returns the result of the first one to finish:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `IsValid(s string) bool`. The string holds only `(`, `)`, `[`, `]`, `{` and `}`. It is valid when every opening bracket is closed by a bracket of the same kind, in the correct order. The empty string is valid.

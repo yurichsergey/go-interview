@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [scheduler.go](scheduler.go) · [scheduler_test.go](scheduler_test.go)
+
 ## Task
 
 In `scheduler.go`, implement a counter that is split into shards. Each goroutine adds to its own shard, so the goroutines do not all update one shared value.

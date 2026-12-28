@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+
 ## Task
 
 `Post` embeds `Timestamps`, so `Post` gets the fields `CreatedAt` and `UpdatedAt` and the method `Touch` from `Timestamps`. In `structs.go`, implement:

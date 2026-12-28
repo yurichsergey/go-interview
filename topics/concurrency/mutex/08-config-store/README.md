@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement a map of settings that many goroutines read and a few write. Use a `sync.RWMutex`, so readers can run at the same time.

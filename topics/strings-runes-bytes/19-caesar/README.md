@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 The Caesar cipher shifts each letter by a fixed amount. In `strings.go`, implement `Caesar(s string, shift int) string`:

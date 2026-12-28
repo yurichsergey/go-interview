@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement `MinOf(first int, rest ...int) int`. It returns the smallest of `first` and the values in `rest`.

@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 Copying the `head` pointer of a list copies only the first node's address, so both lists share every node. In `memory.go`, implement `CloneList(head *Node) *Node`. It returns a list with new nodes that hold the same values in the same order.

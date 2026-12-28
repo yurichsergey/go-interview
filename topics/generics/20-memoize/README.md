@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 Memoization saves results so that a slow function runs once per input. In `generics.go`, implement `Memoize[K comparable, V any](f func(K) V) func(K) V`:

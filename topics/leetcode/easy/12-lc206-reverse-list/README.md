@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, the stub defines `ListNode`. Implement `ReverseList(head *ListNode) *ListNode`. It reverses the list by changing the `Next` pointers, and returns the new head. A nil list gives `nil`.

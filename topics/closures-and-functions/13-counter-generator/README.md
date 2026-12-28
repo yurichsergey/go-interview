@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement `NewCounter(start int) func() int`. It returns a function that gives `start` on the first call, then `start + 1`, then `start + 2`, and so on.

@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+
 ## Task
 
 A plain map is not safe for concurrent use (see exercise 19). In `maps.go`, build a string cache that is safe to share between goroutines, using a `sync.Mutex` around a `map[string]string`:

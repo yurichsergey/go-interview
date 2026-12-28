@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 A set holds each value once. In `generics.go`, implement a generic `Set[T comparable]` on top of a map. The stub already declares the struct, which has a single `items` map field.

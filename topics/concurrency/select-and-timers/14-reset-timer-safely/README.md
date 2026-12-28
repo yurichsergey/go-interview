@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [timers.go](timers.go) · [timers_test.go](timers_test.go)
+
 ## Task
 
 In `timers.go`, implement `ResetTimer(t *time.Timer, d time.Duration)`. After the call, `t` must fire after `d`, and no value from before the call may come out of `t.C`.

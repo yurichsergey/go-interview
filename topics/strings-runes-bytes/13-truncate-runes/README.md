@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 A field with a limit of `n` characters must not cut a character in half. In `strings.go`, implement `Truncate(s string, n int) string`:

@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [context.go](context.go) · [context_test.go](context_test.go)
+
 ## Task
 
 A web request often carries the user it belongs to. In `context.go`, implement:

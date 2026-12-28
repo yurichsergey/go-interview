@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+
 ## Task
 
 A set of ints can be a `map[int]struct{}`. The empty struct takes no memory, so only the keys matter. In `maps.go`, implement:

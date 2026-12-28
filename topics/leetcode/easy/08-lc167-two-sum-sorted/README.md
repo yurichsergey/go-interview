@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `TwoSumSorted(numbers []int, target int) (int, int, bool)`. `numbers` is sorted in ascending order. Find indices `i < j` with `numbers[i] + numbers[j] == target`.

@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `ParallelSum(xs []int, parts int) int`. It splits `xs` into `parts` chunks, sums each chunk in its own goroutine, and returns the total:

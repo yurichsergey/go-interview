@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+
 ## Task
 
 A string is a sequence of bytes, so a byte count is a natural frequency table. In `strings.go`, implement `ByteCounts(s string) [256]int`. Element `b` of the result is how many bytes in `s` equal `b`.

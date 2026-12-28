@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [channels.go](channels.go) · [channels_test.go](channels_test.go)
+
 ## Task
 
 In `channels.go`, implement:

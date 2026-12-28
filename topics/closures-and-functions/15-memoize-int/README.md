@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 In `closures.go`, implement `Memoize(f func(int) int) func(int) int`. It returns a function with the same results as `f`, but it calls `f` at most once for each argument.

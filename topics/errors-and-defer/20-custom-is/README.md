@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 `errors.Is` compares with `==` by default. An error type can change that by adding an `Is(target error) bool` method, which `errors.Is` calls. In `errors.go`, `StatusError` already has an `Error` method. Implement its `Is` method:

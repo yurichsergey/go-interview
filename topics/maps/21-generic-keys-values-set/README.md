@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+
 ## Task
 
 Write generic helpers that work on any map, and a generic set type. In `maps.go`, implement:

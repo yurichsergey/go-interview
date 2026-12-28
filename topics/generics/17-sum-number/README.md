@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+
 ## Task
 
 In `generics.go`, implement `Sum[T Number](xs []T) T`. It returns the total of the values in `xs`. The `Number` constraint is already declared and covers `int`, `int64` and `float64`, including named types whose underlying type is one of them. For an empty slice, return `0`.

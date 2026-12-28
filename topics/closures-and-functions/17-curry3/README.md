@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+
 ## Task
 
 Currying turns `f(a, b, c)` into `f(a)(b)(c)`, where each step takes one argument and returns a function. In `closures.go`, implement `Curry3(f func(a, b, c int) int) func(int) func(int) func(int) int`.

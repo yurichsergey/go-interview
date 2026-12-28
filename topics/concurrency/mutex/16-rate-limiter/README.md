@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+
 ## Task
 
 In `mutex.go`, implement a token-bucket rate limiter. A bucket holds up to `burst` tokens. Tokens are added at `ratePerSecond` per second, up to the bucket's size. Each allowed call uses one token.

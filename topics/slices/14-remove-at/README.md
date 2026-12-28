@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+
 ## Task
 
 In `slices.go`, implement two functions. Assume `0 <= i < len(s)`.

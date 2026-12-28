@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 `&s[i]` gives a pointer to an element inside the slice's array, and writing through that pointer changes the slice. In `memory.go`, implement `LastPtr(s []int) *int`. It returns a pointer to the last element of `s`.

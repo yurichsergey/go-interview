@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+
 ## Task
 
 Errors are often wrapped several times as they travel up the call stack. Logging the root cause is often more useful than the outermost message. In `errors.go`, implement `Root(err error) error`:

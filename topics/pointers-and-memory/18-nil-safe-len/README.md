@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 A method with a pointer receiver can be called on a `nil` pointer. The method then has to check for `nil` itself. In `memory.go`, implement `(n *Node) Len() int`. It counts the nodes from `n` to the end of the list.

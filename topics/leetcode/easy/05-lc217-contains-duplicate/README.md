@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `ContainsDuplicate(nums []int) bool`. Return `true` when some value appears at least twice, and `false` when every value is different. An empty slice has no duplicates.

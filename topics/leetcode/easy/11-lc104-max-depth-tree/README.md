@@ -2,6 +2,8 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, the stub defines `TreeNode` with a value and `Left` and `Right` children. Implement `MaxDepth(root *TreeNode) int`. It returns the number of nodes on the longest path from the root down to a leaf. An empty tree has depth `0`.

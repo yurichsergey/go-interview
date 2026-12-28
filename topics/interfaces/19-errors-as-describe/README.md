@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+
 ## Task
 
 Errors are often wrapped with `fmt.Errorf("...: %w", err)`. A type switch on the error sees only the outer error, so it does not find the inner one. `errors.As` searches the whole chain. In `interfaces.go`, implement:

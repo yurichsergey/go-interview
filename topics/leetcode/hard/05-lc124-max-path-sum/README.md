@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, the stub defines `TreeNode`. Implement `MaxPathSum(root *TreeNode) int`. A path is any sequence of nodes where each step moves to a parent or a child. It may start and end anywhere, and a path of one node counts. Return the largest sum of values along any path.

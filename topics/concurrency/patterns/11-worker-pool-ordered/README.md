@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+
 ## Task
 
 In `patterns.go`, implement `WorkerPool(jobs []int, workers int, f func(int) int) []int`. It applies `f` to every job, using `workers` goroutines at once.

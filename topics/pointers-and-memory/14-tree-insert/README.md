@@ -2,6 +2,8 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
+**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+
 ## Task
 
 The stub defines `Tree`, a node with a `Val` and pointers to a `Left` and a `Right` child. In `memory.go`, implement:

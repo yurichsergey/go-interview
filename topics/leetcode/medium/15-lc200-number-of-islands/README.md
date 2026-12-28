@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+
 ## Task
 
 In `leetcode.go`, implement `NumIslands(grid [][]byte) int`. Each cell is `'1'` (land) or `'0'` (water). An island is a group of land cells connected horizontally or vertically. Return how many islands there are. Do not change `grid`.

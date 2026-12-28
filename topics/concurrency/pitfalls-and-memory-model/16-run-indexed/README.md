@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+
 ## Task
 
 In `pitfalls.go`, implement `RunIndexed(ids []int) []int`. It starts one goroutine per id. Each goroutine computes `id * 10` and writes it to the slot for its index:

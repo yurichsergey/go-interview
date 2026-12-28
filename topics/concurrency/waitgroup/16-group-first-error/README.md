@@ -2,6 +2,8 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
+**Files:** [folder](./) · [waitgroup.go](waitgroup.go) · [waitgroup_test.go](waitgroup_test.go)
+
 ## Task
 
 `golang.org/x/sync/errgroup` runs several functions and reports an error. This is a small version without the context. In `waitgroup.go`, implement:
