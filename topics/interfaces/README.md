@@ -16,7 +16,7 @@ There are two kinds of exercise:
 | 01 | [A type satisfies an interface implicitly](01-satisfy-implicitly/) | Predict |
 | 02 | [An interface holds a copy of a value](02-interface-holds-a-copy/) | Predict |
 | 03 | [Shape area](03-shape-area/) | Implement |
-| 04 | [`any` holds any type](04-any-and-type-names/) | Predict |
+| 04 | [`any` holds any type](04-any-and-type-names/README.md) | Predict |
 | 05 | [Join Stringers](05-stringer-join/) | Implement |
 | 06 | [Describe with a type switch](06-describe-with-type-switch/) | Implement |
 | 07 | [Comparing interface values](07-comparing-interfaces/) | Predict |
