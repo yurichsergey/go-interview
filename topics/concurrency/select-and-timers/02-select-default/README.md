@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/select-and-timers/02-select-default) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/select-and-timers/02-select-default/main.go)
 
 ## Question
 

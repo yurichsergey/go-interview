@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/pitfalls-and-memory-model/13-try-send) · [pitfalls.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/pitfalls-and-memory-model/13-try-send/pitfalls.go) · [pitfalls_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/pitfalls-and-memory-model/13-try-send/pitfalls_test.go)
 
 ## Task
 

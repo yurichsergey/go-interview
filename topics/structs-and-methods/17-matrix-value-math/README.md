@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/structs-and-methods/17-matrix-value-math) · [structs.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/17-matrix-value-math/structs.go) · [structs_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/17-matrix-value-math/structs_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [channels.go](channels.go) · [channels_test.go](channels_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/channels/18-receive-with-timeout) · [channels.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/channels/18-receive-with-timeout/channels.go) · [channels_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/channels/18-receive-with-timeout/channels_test.go)
 
 ## Task
 

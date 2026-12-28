@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/mutex/08-config-store) · [mutex.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/08-config-store/mutex.go) · [mutex_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/08-config-store/mutex_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [pitfalls.go](pitfalls.go) · [pitfalls_test.go](pitfalls_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/pitfalls-and-memory-model/17-handoff-channel) · [pitfalls.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/pitfalls-and-memory-model/17-handoff-channel/pitfalls.go) · [pitfalls_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/pitfalls-and-memory-model/17-handoff-channel/pitfalls_test.go)
 
 ## Task
 

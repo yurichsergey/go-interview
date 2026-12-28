@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/hard/09-lc300-longest-increasing) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/09-lc300-longest-increasing/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/09-lc300-longest-increasing/leetcode_test.go)
 
 ## Task
 

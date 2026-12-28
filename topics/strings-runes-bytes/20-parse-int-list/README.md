@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/strings-runes-bytes/20-parse-int-list) · [strings.go](https://github.com/yurichsergey/go-interview/blob/main/topics/strings-runes-bytes/20-parse-int-list/strings.go) · [strings_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/strings-runes-bytes/20-parse-int-list/strings_test.go)
 
 ## Task
 

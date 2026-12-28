@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [scheduler.go](scheduler.go) · [scheduler_test.go](scheduler_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/scheduler/18-spin-lock) · [scheduler.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/scheduler/18-spin-lock/scheduler.go) · [scheduler_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/scheduler/18-spin-lock/scheduler_test.go)
 
 ## Task
 

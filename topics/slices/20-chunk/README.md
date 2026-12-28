@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/slices/20-chunk) · [slices.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/20-chunk/slices.go) · [slices_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/20-chunk/slices_test.go)
 
 ## Task
 

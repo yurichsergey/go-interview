@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/errors-and-defer/06-recover-only-in-deferred-call) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/06-recover-only-in-deferred-call/main.go)
 
 ## Question
 

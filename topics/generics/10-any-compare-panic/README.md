@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/generics/10-any-compare-panic) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/generics/10-any-compare-panic/main.go)
 
 ## Question
 

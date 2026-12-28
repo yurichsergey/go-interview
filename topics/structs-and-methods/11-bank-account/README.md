@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/structs-and-methods/11-bank-account) · [structs.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/11-bank-account/structs.go) · [structs_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/11-bank-account/structs_test.go)
 
 ## Task
 

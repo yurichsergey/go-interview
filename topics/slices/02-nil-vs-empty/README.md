@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/slices/02-nil-vs-empty) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/02-nil-vs-empty/main.go)
 
 ## Question
 

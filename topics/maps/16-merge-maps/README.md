@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/maps/16-merge-maps) · [maps.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/16-merge-maps/maps.go) · [maps_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/16-merge-maps/maps_test.go)
 
 ## Task
 

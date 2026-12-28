@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/09-typed-nil-error) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/09-typed-nil-error/main.go)
 
 ## Question
 

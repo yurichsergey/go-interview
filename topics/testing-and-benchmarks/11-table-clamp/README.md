@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [tests.go](tests.go) · [tests_test.go](tests_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/testing-and-benchmarks/11-table-clamp) · [tests.go](https://github.com/yurichsergey/go-interview/blob/main/topics/testing-and-benchmarks/11-table-clamp/tests.go) · [tests_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/testing-and-benchmarks/11-table-clamp/tests_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [context.go](context.go) · [context_test.go](context_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/context/06-is-done) · [context.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/context/06-is-done/context.go) · [context_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/context/06-is-done/context_test.go)
 
 ## Task
 

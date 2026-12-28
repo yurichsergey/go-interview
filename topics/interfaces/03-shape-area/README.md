@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/03-shape-area) · [interfaces.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/03-shape-area/interfaces.go) · [interfaces_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/03-shape-area/interfaces_test.go)
 
 ## Task
 

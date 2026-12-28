@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/maps/07-sorted-keys) · [maps.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/07-sorted-keys/maps.go) · [maps_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/07-sorted-keys/maps_test.go)
 
 ## Task
 

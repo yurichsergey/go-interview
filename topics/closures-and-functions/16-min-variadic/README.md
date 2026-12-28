@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/closures-and-functions/16-min-variadic) · [closures.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/16-min-variadic/closures.go) · [closures_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/16-min-variadic/closures_test.go)
 
 ## Task
 

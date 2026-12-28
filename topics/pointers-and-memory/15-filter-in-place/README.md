@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/pointers-and-memory/15-filter-in-place) · [memory.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/15-filter-in-place/memory.go) · [memory_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/15-filter-in-place/memory_test.go)
 
 ## Task
 

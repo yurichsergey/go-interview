@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/errors-and-defer/10-sentinel-vs-wrapped-compare) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/10-sentinel-vs-wrapped-compare/main.go)
 
 ## Question
 

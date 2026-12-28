@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/errors-and-defer/08-wrap-with-percent-w) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/08-wrap-with-percent-w/main.go)
 
 ## Question
 

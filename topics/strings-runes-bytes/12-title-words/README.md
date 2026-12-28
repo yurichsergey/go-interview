@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [strings.go](strings.go) · [strings_test.go](strings_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/strings-runes-bytes/12-title-words) · [strings.go](https://github.com/yurichsergey/go-interview/blob/main/topics/strings-runes-bytes/12-title-words/strings.go) · [strings_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/strings-runes-bytes/12-title-words/strings_test.go)
 
 ## Task
 

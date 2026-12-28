@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/mutex/06-try-with-lock) · [mutex.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/06-try-with-lock/mutex.go) · [mutex_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/06-try-with-lock/mutex_test.go)
 
 ## Task
 

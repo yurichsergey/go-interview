@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/hard/04-lc76-minimum-window) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/04-lc76-minimum-window/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/04-lc76-minimum-window/leetcode_test.go)
 
 ## Task
 

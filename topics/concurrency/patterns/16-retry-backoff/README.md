@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/patterns/16-retry-backoff) · [patterns.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/patterns/16-retry-backoff/patterns.go) · [patterns_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/patterns/16-retry-backoff/patterns_test.go)
 
 ## Task
 

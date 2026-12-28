@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/channels/13-pipeline-order) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/channels/13-pipeline-order/main.go)
 
 ## Question
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/pointers-and-memory/14-tree-insert) · [memory.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/14-tree-insert/memory.go) · [memory_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/14-tree-insert/memory_test.go)
 
 ## Task
 

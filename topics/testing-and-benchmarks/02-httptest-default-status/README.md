@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/testing-and-benchmarks/02-httptest-default-status) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/testing-and-benchmarks/02-httptest-default-status/main.go)
 
 ## Question
 

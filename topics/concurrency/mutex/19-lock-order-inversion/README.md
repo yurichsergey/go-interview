@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/mutex/19-lock-order-inversion) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/19-lock-order-inversion/main.go)
 
 ## Question
 

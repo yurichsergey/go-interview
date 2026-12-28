@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [patterns.go](patterns.go) · [patterns_test.go](patterns_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/patterns/14-generate-square-cancel) · [patterns.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/patterns/14-generate-square-cancel/patterns.go) · [patterns_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/patterns/14-generate-square-cancel/patterns_test.go)
 
 ## Task
 

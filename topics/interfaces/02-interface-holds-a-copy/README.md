@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/02-interface-holds-a-copy) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/02-interface-holds-a-copy/main.go)
 
 ## Question
 

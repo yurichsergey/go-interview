@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/13-counting-writer) · [interfaces.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/13-counting-writer/interfaces.go) · [interfaces_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/13-counting-writer/interfaces_test.go)
 
 ## Task
 

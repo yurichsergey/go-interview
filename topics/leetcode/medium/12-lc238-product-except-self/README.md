@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/medium/12-lc238-product-except-self) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/medium/12-lc238-product-except-self/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/medium/12-lc238-product-except-self/leetcode_test.go)
 
 ## Task
 

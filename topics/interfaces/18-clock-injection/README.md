@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/18-clock-injection) · [interfaces.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/18-clock-injection/interfaces.go) · [interfaces_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/18-clock-injection/interfaces_test.go)
 
 ## Task
 

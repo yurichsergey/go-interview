@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/patterns/09-retry-count) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/patterns/09-retry-count/main.go)
 
 ## Question
 

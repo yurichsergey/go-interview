@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [memory.go](memory.go) · [memory_test.go](memory_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/pointers-and-memory/19-first-non-nil) · [memory.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/19-first-non-nil/memory.go) · [memory_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/pointers-and-memory/19-first-non-nil/memory_test.go)
 
 ## Task
 

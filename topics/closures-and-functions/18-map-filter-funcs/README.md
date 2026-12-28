@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/closures-and-functions/18-map-filter-funcs) · [closures.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/18-map-filter-funcs/closures.go) · [closures_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/18-map-filter-funcs/closures_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/structs-and-methods/14-constructor-validation) · [structs.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/14-constructor-validation/structs.go) · [structs_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/14-constructor-validation/structs_test.go)
 
 ## Task
 

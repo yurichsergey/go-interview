@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/hard/05-lc124-max-path-sum) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/05-lc124-max-path-sum/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/05-lc124-max-path-sum/leetcode_test.go)
 
 ## Task
 

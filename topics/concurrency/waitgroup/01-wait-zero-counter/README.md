@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/waitgroup/01-wait-zero-counter) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/waitgroup/01-wait-zero-counter/main.go)
 
 ## Question
 

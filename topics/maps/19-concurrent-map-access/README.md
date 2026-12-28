@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Predict the problem, then implement
 
-**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/maps/19-concurrent-map-access) · [maps.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/19-concurrent-map-access/maps.go) · [maps_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/19-concurrent-map-access/maps_test.go)
 
 ## Scenario
 

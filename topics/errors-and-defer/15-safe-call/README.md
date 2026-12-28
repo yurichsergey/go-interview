@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/errors-and-defer/15-safe-call) · [errors.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/15-safe-call/errors.go) · [errors_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/15-safe-call/errors_test.go)
 
 ## Task
 

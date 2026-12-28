@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [errors.go](errors.go) · [errors_test.go](errors_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/errors-and-defer/11-divide-sentinel) · [errors.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/11-divide-sentinel/errors.go) · [errors_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/errors-and-defer/11-divide-sentinel/errors_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/slices/07-reverse-in-place) · [slices.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/07-reverse-in-place/slices.go) · [slices_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/07-reverse-in-place/slices_test.go)
 
 ## Task
 

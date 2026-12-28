@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Predict the problem, then implement
 
-**Files:** [folder](./) · [slices.go](slices.go) · [slices_test.go](slices_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/slices/19-header-memory-leak) · [slices.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/19-header-memory-leak/slices.go) · [slices_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/slices/19-header-memory-leak/slices_test.go)
 
 ## Scenario
 

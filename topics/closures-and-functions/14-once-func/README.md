@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [closures.go](closures.go) · [closures_test.go](closures_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/closures-and-functions/14-once-func) · [closures.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/14-once-func/closures.go) · [closures_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/closures-and-functions/14-once-func/closures_test.go)
 
 ## Task
 

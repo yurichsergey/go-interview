@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [context.go](context.go) · [context_test.go](context_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/context/19-gather-cancel-on-error) · [context.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/context/19-gather-cancel-on-error/context.go) · [context_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/context/19-gather-cancel-on-error/context_test.go)
 
 ## Task
 

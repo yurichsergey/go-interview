@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [mutex.go](mutex.go) · [mutex_test.go](mutex_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/mutex/14-atomic-max) · [mutex.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/14-atomic-max/mutex.go) · [mutex_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/14-atomic-max/mutex_test.go)
 
 ## Task
 

@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/generics/17-sum-number) · [generics.go](https://github.com/yurichsergey/go-interview/blob/main/topics/generics/17-sum-number/generics.go) · [generics_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/generics/17-sum-number/generics_test.go)
 
 ## Task
 

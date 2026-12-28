@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/easy/04-lc88-merge-sorted) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/easy/04-lc88-merge-sorted/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/easy/04-lc88-merge-sorted/leetcode_test.go)
 
 ## Task
 

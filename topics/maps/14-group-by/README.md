@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [maps.go](maps.go) · [maps_test.go](maps_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/maps/14-group-by) · [maps.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/14-group-by/maps.go) · [maps_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/maps/14-group-by/maps_test.go)
 
 ## Task
 

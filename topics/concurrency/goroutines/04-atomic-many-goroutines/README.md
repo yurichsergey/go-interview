@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/goroutines/04-atomic-many-goroutines) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/goroutines/04-atomic-many-goroutines/main.go)
 
 ## Question
 

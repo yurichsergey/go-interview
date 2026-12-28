@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [interfaces.go](interfaces.go) · [interfaces_test.go](interfaces_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/interfaces/25-notify-all-errors) · [interfaces.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/25-notify-all-errors/interfaces.go) · [interfaces_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/interfaces/25-notify-all-errors/interfaces_test.go)
 
 ## Task
 

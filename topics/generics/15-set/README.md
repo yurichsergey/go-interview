@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Implement
 
-**Files:** [folder](./) · [generics.go](generics.go) · [generics_test.go](generics_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/generics/15-set) · [generics.go](https://github.com/yurichsergey/go-interview/blob/main/topics/generics/15-set/generics.go) · [generics_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/generics/15-set/generics_test.go)
 
 ## Task
 

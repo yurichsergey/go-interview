@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [structs.go](structs.go) · [structs_test.go](structs_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/structs-and-methods/12-stack-zero-value) · [structs.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/12-stack-zero-value/structs.go) · [structs_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/structs-and-methods/12-stack-zero-value/structs_test.go)
 
 ## Task
 

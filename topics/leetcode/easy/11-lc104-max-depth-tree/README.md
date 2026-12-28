@@ -2,7 +2,7 @@
 
 **Difficulty:** Easy · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/easy/11-lc104-max-depth-tree) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/easy/11-lc104-max-depth-tree/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/easy/11-lc104-max-depth-tree/leetcode_test.go)
 
 ## Task
 

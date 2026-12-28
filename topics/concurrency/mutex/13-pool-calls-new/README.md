@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/concurrency/mutex/13-pool-calls-new) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/concurrency/mutex/13-pool-calls-new/main.go)
 
 ## Question
 

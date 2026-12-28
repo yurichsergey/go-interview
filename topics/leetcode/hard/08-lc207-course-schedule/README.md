@@ -2,7 +2,7 @@
 
 **Difficulty:** Hard · **Type:** Implement
 
-**Files:** [folder](./) · [leetcode.go](leetcode.go) · [leetcode_test.go](leetcode_test.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/leetcode/hard/08-lc207-course-schedule) · [leetcode.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/08-lc207-course-schedule/leetcode.go) · [leetcode_test.go](https://github.com/yurichsergey/go-interview/blob/main/topics/leetcode/hard/08-lc207-course-schedule/leetcode_test.go)
 
 ## Task
 

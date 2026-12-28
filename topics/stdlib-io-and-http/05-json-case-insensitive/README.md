@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium · **Type:** Predict the output
 
-**Files:** [folder](./) · [main.go](main.go)
+**Files:** [folder](https://github.com/yurichsergey/go-interview/tree/main/topics/stdlib-io-and-http/05-json-case-insensitive) · [main.go](https://github.com/yurichsergey/go-interview/blob/main/topics/stdlib-io-and-http/05-json-case-insensitive/main.go)
 
 ## Question
 
