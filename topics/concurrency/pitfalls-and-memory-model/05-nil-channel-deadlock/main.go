@@ -1,0 +1,10 @@
+package main
+
+import "fmt"
+
+func main() {
+	var ch chan int
+	fmt.Println("before")
+	<-ch
+	fmt.Println("after")
+}

@@ -7,8 +7,16 @@ Practice material for Go interviews.
 - [Slices](topics/slices/): 22 exercises, from easy to hard. Each one is either "predict the output" or "implement the function". Answers are in collapsible blocks.
 - [Maps](topics/maps/): 22 exercises, from easy to hard. Same format as slices. Covers nil maps, comma-ok, iteration order, struct and array keys, concurrency, and a sync.Map vs mutex comparison.
 - [Interfaces](topics/interfaces/): 25 exercises, from easy to hard. Covers method sets, nil interfaces, type assertions, `any`, `errors.As`, and `io` interfaces.
-- [LeetCode-style](topics/leetcode/): 13 algorithm puzzles in three difficulty tiers (easy, medium, hard). Each folder is named with its LeetCode number.
-- [Concurrency](topics/concurrency/): chapters on goroutines, channels, WaitGroup, context, the scheduler and mutex. Goroutines, channels, WaitGroup and Once, context, scheduler, and mutex (20 exercises each) are done.
+- [Structs and methods](topics/structs-and-methods/): 20 exercises. Value and pointer receivers, embedding, struct copies, functional options.
+- [Errors and defer](topics/errors-and-defer/): 20 exercises. Defer order, panic and recover, wrapping with `%w`, `errors.Is`/`As`, `errors.Join`.
+- [Strings, runes and bytes](topics/strings-runes-bytes/): 20 exercises. UTF-8, byte vs rune, `strings.Builder`, `strconv` errors.
+- [Generics](topics/generics/): 20 exercises. Type inference, constraints, `comparable` and `~`, generic data structures.
+- [Pointers and memory](topics/pointers-and-memory/): 20 exercises. Pointers to locals, `new` vs `make`, slice aliasing, struct padding, linked lists and trees.
+- [Closures and functions](topics/closures-and-functions/): 20 exercises. Closure capture (including Go 1.22 loop variables), variadics, method values, `init` order, memoization.
+- [Testing and benchmarks](topics/testing-and-benchmarks/): 20 exercises. `httptest`, table tests, subtests, benchmarks, `AllocsPerRun`, fuzzing.
+- [Standard library: I/O, JSON, time and HTTP](topics/stdlib-io-and-http/): 20 exercises. `bufio`, `io`, `encoding/json`, time formats and durations, `net/url`, an HTTP client with a timeout.
+- [LeetCode-style](topics/leetcode/): 37 algorithm puzzles in three difficulty tiers (easy, medium, hard). Each folder is named with its LeetCode number.
+- [Concurrency](topics/concurrency/): nine chapters of 20 exercises each: goroutines, channels, WaitGroup and Once, context, scheduler, mutex, select and timers, patterns, and pitfalls with the memory model. All are done.
 
 ## Running the exercises
 
@@ -24,3 +32,18 @@ go run ./topics/slices/01-len-and-cap
 # implement exercise (tests fail until you write the code)
 go test ./topics/slices/06-sum-and-max
 ```
+
+## Adding an exercise
+
+Each topic is a folder of numbered exercises, `topics/<topic>/NN-kebab-name/`, with a `README.md` index that lists them by difficulty.
+
+- **Predict the output:** a `main.go` in `package main`, and a `README.md` with a `## Question` section, the program, and a collapsible `<details markdown="1">` answer. The answer holds the exact output in a ```` ```text ```` block, then an explanation.
+- **Implement:** a `README.md` (Task, Run the tests, Hints, Answer), a stub file with `//go:build !solution` and `// TODO: implement` bodies, a `_test.go` file with no build tag, and a `solution.go` with `//go:build solution`.
+- The README header is `# NN — Title`, then `**Difficulty:** X · **Type:** Predict the output` or `Implement`.
+
+Before you commit a new exercise:
+
+- A predict program prints the same output on every run, and it matches the answer.
+- A stub fails the tests, without hanging or panicking.
+- The solution passes `go test -race -count=5 -tags solution ./topics/<topic>/...`.
+- `gofmt -l` and `go vet` are clean.

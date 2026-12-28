@@ -12,3 +12,6 @@ Exercises on concurrency in Go, organised by topic. Each chapter is its own fold
 | [Context](context/) | 20 | Done |
 | [Scheduler](scheduler/) | 20 | Done |
 | [Mutex](mutex/) | 20 | Done |
+| [Select and timers](select-and-timers/) | 20 | Done |
+| [Patterns](patterns/) | 20 | Done |
+| [Pitfalls and the memory model](pitfalls-and-memory-model/) | 20 | Done |

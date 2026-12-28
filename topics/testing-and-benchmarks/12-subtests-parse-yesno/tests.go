@@ -1,0 +1,16 @@
+//go:build !solution
+
+package exercise
+
+import "errors"
+
+// ErrNotYesNo is returned for input that is not a recognised yes or no value.
+var ErrNotYesNo = errors.New("not a yes/no value")
+
+// ParseYesNo reads a yes or no answer. It accepts "yes", "y", "true" and "1" as
+// true, and "no", "n", "false" and "0" as false. Spaces around the input are
+// ignored, and case does not matter. Anything else returns ErrNotYesNo.
+func ParseYesNo(s string) (bool, error) {
+	// TODO: implement
+	return false, nil
+}

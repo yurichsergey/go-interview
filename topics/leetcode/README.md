@@ -14,6 +14,14 @@ The exercises are grouped by difficulty. Each folder name includes the LeetCode 
 | 02 | [Remove duplicates from a sorted slice](easy/02-lc26-remove-duplicates/) | 26 | Implement |
 | 03 | [Move zeroes to the end](easy/03-lc283-move-zeroes/) | 283 | Implement |
 | 04 | [Merge two sorted slices](easy/04-lc88-merge-sorted/) | 88 | Implement |
+| 05 | [Contains duplicate](easy/05-lc217-contains-duplicate/) | 217 | Implement |
+| 06 | [Valid parentheses](easy/06-lc20-valid-parentheses/) | 20 | Implement |
+| 07 | [Best time to buy and sell stock](easy/07-lc121-best-time-to-buy-sell/) | 121 | Implement |
+| 08 | [Two sum in a sorted slice](easy/08-lc167-two-sum-sorted/) | 167 | Implement |
+| 09 | [Binary search](easy/09-lc704-binary-search/) | 704 | Implement |
+| 10 | [Valid anagram](easy/10-lc242-valid-anagram/) | 242 | Implement |
+| 11 | [Maximum depth of a binary tree](easy/11-lc104-max-depth-tree/) | 104 | Implement |
+| 12 | [Reverse a linked list](easy/12-lc206-reverse-list/) | 206 | Implement |
 
 ### Medium
 
@@ -27,12 +35,28 @@ The exercises are grouped by difficulty. Each folder name includes the LeetCode 
 | 06 | [Count subarrays with sum k](medium/06-lc560-subarray-sum-equals-k/) | 560 | Implement |
 | 07 | [Top k most frequent values](medium/07-lc347-top-k-frequent/) | 347 | Implement |
 | 08 | [LRU cache](medium/08-lc146-lru-cache/) | 146 | Implement |
+| 09 | [Container with most water](medium/09-lc11-container-most-water/) | 11 | Implement |
+| 10 | [Merge intervals](medium/10-lc56-merge-intervals/) | 56 | Implement |
+| 11 | [Longest consecutive sequence](medium/11-lc128-longest-consecutive/) | 128 | Implement |
+| 12 | [Product of array except self](medium/12-lc238-product-except-self/) | 238 | Implement |
+| 13 | [Coin change](medium/13-lc322-coin-change/) | 322 | Implement |
+| 14 | [Add two numbers](medium/14-lc2-add-two-numbers/) | 2 | Implement |
+| 15 | [Number of islands](medium/15-lc200-number-of-islands/) | 200 | Implement |
+| 16 | [Kth largest element](medium/16-lc215-kth-largest/) | 215 | Implement |
 
 ### Hard
 
 | # | Exercise | LeetCode | Type |
 |---|----------|----------|------|
 | 01 | [Sliding window maximum](hard/01-lc239-sliding-window-maximum/) | 239 | Implement |
+| 02 | [Median of two sorted arrays](hard/02-lc4-median-two-sorted-arrays/) | 4 | Implement |
+| 03 | [Trapping rain water](hard/03-lc42-trapping-rain-water/) | 42 | Implement |
+| 04 | [Minimum window substring](hard/04-lc76-minimum-window/) | 76 | Implement |
+| 05 | [Binary tree maximum path sum](hard/05-lc124-max-path-sum/) | 124 | Implement |
+| 06 | [Reverse nodes in k-groups](hard/06-lc25-reverse-k-group/) | 25 | Implement |
+| 07 | [Edit distance](hard/07-lc72-edit-distance/) | 72 | Implement |
+| 08 | [Course schedule](hard/08-lc207-course-schedule/) | 207 | Implement |
+| 09 | [Longest increasing subsequence](hard/09-lc300-longest-increasing/) | 300 | Implement |
 
 ## Running
 
