@@ -1,0 +1,14 @@
+# Go Concurrency — Exercises
+
+Exercises on concurrency in Go, organised by topic. Each chapter is its own folder with a `README.md` that lists its exercises.
+
+## Chapters
+
+| Chapter | Exercises | Status |
+|---------|-----------|--------|
+| [Goroutines](goroutines/) | 20 | Done |
+| Channels | — | To do |
+| WaitGroup | — | To do |
+| Context | — | To do |
+| Scheduler | — | To do |
+| Mutex | — | To do |
