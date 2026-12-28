@@ -9,6 +9,6 @@ Exercises on concurrency in Go, organised by topic. Each chapter is its own fold
 | [Goroutines](goroutines/) | 20 | Done |
 | [Channels](channels/) | 20 | Done |
 | [WaitGroup and Once](waitgroup/) | 20 | Done |
-| Context | — | To do |
+| [Context](context/) | 20 | Done |
 | Scheduler | — | To do |
 | Mutex | — | To do |
