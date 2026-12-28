@@ -7,7 +7,7 @@
 A `Matrix` is a `[2][2]int` array. Arrays are values, so `a := b` copies all four numbers. In `structs.go`, implement:
 
 - `(a Matrix) Mul(b Matrix) Matrix` — return the matrix product `a * b`. The product of `[[a b] [c d]]` and `[[e f] [g h]]` is `[[ae+bg af+bh] [ce+dg cf+dh]]`. Neither input may change.
-- `Fib(n int) int` — return the `n`-th Fibonacci number, where `Fib(0) = 0` and `Fib(1) = 1`. For `n < 0`, return `0`. Use `Mul` and the matrix `{{1, 1}, {1, 0}}`, raised to the power `n`.
+- `Fib(n int) int` — return the `n`-th Fibonacci number, where `Fib(0) = 0` and `Fib(1) = 1`. For `n < 0`, return `0`. Use `Mul` and the matrix `[[1, 1], [1, 0]]`, raised to the power `n`.
 
 Do not change the names or signatures.
 
@@ -22,7 +22,7 @@ The tests fail until you implement the functions.
 ## Hints
 
 - Three nested loops over `0..1` give the product: `c[i][j] += a[i][k] * b[k][j]`.
-- Start the power with the identity matrix `{{1, 0}, {0, 1}}`, then multiply by the base `n` times.
+- Start the power with the identity matrix `[[1, 0], [0, 1]]`, then multiply by the base `n` times.
 - `Mul` must not change `a` or `b`. Build a new matrix and return it.
 
 <details markdown="1">
@@ -49,8 +49,8 @@ func (a Matrix) Mul(b Matrix) Matrix {
 }
 
 func Fib(n int) int {
-	result := Matrix{{1, 0}, {0, 1}}
-	base := Matrix{{1, 1}, {1, 0}}
+	result := Matrix{ {1, 0}, {0, 1} }
+	base := Matrix{ {1, 1}, {1, 0} }
 	for range max(n, 0) {
 		result = result.Mul(base)
 	}

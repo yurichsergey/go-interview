@@ -47,3 +47,4 @@ Before you commit a new exercise:
 - A stub fails the tests, without hanging or panicking.
 - The solution passes `go test -race -count=5 -tags solution ./topics/<topic>/...`.
 - `gofmt -l` and `go vet` are clean.
+- Keep Liquid tags out of Markdown. GitHub Pages runs Liquid on every page, so two opening braces in a row break the site build, even inside code. Put a space between them, as in `Point{ {1, 2} }`.

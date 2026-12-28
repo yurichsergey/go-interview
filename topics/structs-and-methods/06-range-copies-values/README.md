@@ -8,7 +8,7 @@
 type Point struct{ X, Y int }
 
 func main() {
-	pts := []Point{{1, 2}, {3, 4}}
+	pts := []Point{ {1, 2}, {3, 4} }
 
 	for _, p := range pts {
 		p.X *= 10

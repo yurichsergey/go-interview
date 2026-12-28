@@ -18,7 +18,7 @@ func main() {
 	fmt.Println(CountUnique([]float64{1, 1.0, 2}))
 
 	type pt struct{ X, Y int }
-	fmt.Println(CountUnique([]pt{{1, 2}, {1, 2}, {2, 1}}))
+	fmt.Println(CountUnique([]pt{ {1, 2}, {1, 2}, {2, 1} }))
 
 	nan := math.NaN()
 	fmt.Println(CountUnique([]float64{nan, nan}))
