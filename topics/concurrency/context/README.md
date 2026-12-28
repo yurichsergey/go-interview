@@ -13,36 +13,36 @@ There are two kinds of exercise:
 
 | # | Exercise | Type |
 |---|----------|------|
-| 01 | [The background context](01-background-no-deadline/) | Predict |
-| 02 | [What cancel does](02-cancel-err/) | Predict |
-| 03 | [Cancellation flows down the tree](03-cancel-propagates-down/) | Predict |
-| 04 | [Cancelling a child leaves the parent alone](04-child-cancel-leaves-parent/) | Predict |
-| 05 | [A sleep that stops on cancel](05-sleep-with-context/) | Implement |
-| 06 | [Check for cancellation without waiting](06-is-done/) | Implement |
-| 07 | [Count values until cancelled](07-count-until-done/) | Implement |
-| 08 | [Store the user in a context](08-user-context/) | Implement |
+| 01 | [The background context](01-background-no-deadline/README.md) | Predict |
+| 02 | [What cancel does](02-cancel-err/README.md) | Predict |
+| 03 | [Cancellation flows down the tree](03-cancel-propagates-down/README.md) | Predict |
+| 04 | [Cancelling a child leaves the parent alone](04-child-cancel-leaves-parent/README.md) | Predict |
+| 05 | [A sleep that stops on cancel](05-sleep-with-context/README.md) | Implement |
+| 06 | [Check for cancellation without waiting](06-is-done/README.md) | Implement |
+| 07 | [Count values until cancelled](07-count-until-done/README.md) | Implement |
+| 08 | [Store the user in a context](08-user-context/README.md) | Implement |
 
 ### Medium
 
 | # | Exercise | Type |
 |---|----------|------|
-| 09 | [A deadline that has already passed](09-expired-deadline/) | Predict |
-| 10 | [Context keys are compared by type](10-value-keys-by-type/) | Predict |
-| 11 | [Why a context was cancelled](11-cause/) | Predict |
-| 12 | [context.AfterFunc](12-afterfunc/) | Predict |
-| 13 | [A cancelled context wins over default](13-cancelled-before-loop/) | Predict |
-| 14 | [WithoutCancel keeps values but not cancellation](14-without-cancel/) | Predict |
-| 15 | [A producer that stops on cancel](15-producer/) | Implement |
-| 16 | [Retry until cancelled](16-retry/) | Implement |
-| 17 | [Give a function a time limit](17-with-timeout-result/) | Implement |
-| 18 | [A cancel function that gives a reason](18-cancel-with-reason/) | Implement |
+| 09 | [A deadline that has already passed](09-expired-deadline/README.md) | Predict |
+| 10 | [Context keys are compared by type](10-value-keys-by-type/README.md) | Predict |
+| 11 | [Why a context was cancelled](11-cause/README.md) | Predict |
+| 12 | [context.AfterFunc](12-afterfunc/README.md) | Predict |
+| 13 | [A cancelled context wins over default](13-cancelled-before-loop/README.md) | Predict |
+| 14 | [WithoutCancel keeps values but not cancellation](14-without-cancel/README.md) | Predict |
+| 15 | [A producer that stops on cancel](15-producer/README.md) | Implement |
+| 16 | [Retry until cancelled](16-retry/README.md) | Implement |
+| 17 | [Give a function a time limit](17-with-timeout-result/README.md) | Implement |
+| 18 | [A cancel function that gives a reason](18-cancel-with-reason/README.md) | Implement |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 19 | [Gather with cancel on the first error](19-gather-cancel-on-error/) | Implement |
-| 20 | [A worker pool that stops on cancel](20-worker-pool/) | Implement |
+| 19 | [Gather with cancel on the first error](19-gather-cancel-on-error/README.md) | Implement |
+| 20 | [A worker pool that stops on cancel](20-worker-pool/README.md) | Implement |
 
 ## Running
 

@@ -15,36 +15,36 @@ There are two kinds of exercise:
 
 | # | Exercise | Type |
 |---|----------|------|
-| 01 | [Setting GOMAXPROCS](01-gomaxprocs-set-and-read/) | Predict |
-| 02 | [A parked goroutine does not block the others](02-blocked-goroutine-does-not-block/) | Predict |
-| 03 | [Gosched does not change the result](03-gosched-keeps-results/) | Predict |
-| 04 | [Goexit runs the deferred calls](04-goexit-runs-defers/) | Predict |
-| 05 | [Run with a set GOMAXPROCS](05-run-with-procs/) | Implement |
-| 06 | [For each item, in chunks](06-for-each-chunk/) | Implement |
-| 07 | [Wait for a flag](07-wait-flag/) | Implement |
-| 08 | [Take turns](08-take-turns/) | Implement |
+| 01 | [Setting GOMAXPROCS](01-gomaxprocs-set-and-read/README.md) | Predict |
+| 02 | [A parked goroutine does not block the others](02-blocked-goroutine-does-not-block/README.md) | Predict |
+| 03 | [Gosched does not change the result](03-gosched-keeps-results/README.md) | Predict |
+| 04 | [Goexit runs the deferred calls](04-goexit-runs-defers/README.md) | Predict |
+| 05 | [Run with a set GOMAXPROCS](05-run-with-procs/README.md) | Implement |
+| 06 | [For each item, in chunks](06-for-each-chunk/README.md) | Implement |
+| 07 | [Wait for a flag](07-wait-flag/README.md) | Implement |
+| 08 | [Take turns](08-take-turns/README.md) | Implement |
 
 ### Medium
 
 | # | Exercise | Type |
 |---|----------|------|
-| 09 | [A spinning loop is preempted](09-spin-loop-is-preempted/) | Predict |
-| 10 | [Exiting is not instant](10-exit-is-asynchronous/) | Predict |
-| 11 | [A deep recursion in a goroutine](11-deep-stack-in-goroutine/) | Predict |
-| 12 | [Leaked goroutines are counted](12-leaked-goroutines-are-counted/) | Predict |
-| 13 | [Handoff between goroutines](13-handoff-between-goroutines/) | Predict |
-| 14 | [Run a function and report if it finished](14-run-completed/) | Implement |
-| 15 | [Wait for goroutines to exit](15-wait-for-exit/) | Implement |
-| 16 | [Run every task at once](16-run-all-tasks/) | Implement |
-| 17 | [A sharded counter](17-sharded-counter/) | Implement |
-| 18 | [A spin lock](18-spin-lock/) | Implement |
+| 09 | [A spinning loop is preempted](09-spin-loop-is-preempted/README.md) | Predict |
+| 10 | [Exiting is not instant](10-exit-is-asynchronous/README.md) | Predict |
+| 11 | [A deep recursion in a goroutine](11-deep-stack-in-goroutine/README.md) | Predict |
+| 12 | [Leaked goroutines are counted](12-leaked-goroutines-are-counted/README.md) | Predict |
+| 13 | [Handoff between goroutines](13-handoff-between-goroutines/README.md) | Predict |
+| 14 | [Run a function and report if it finished](14-run-completed/README.md) | Implement |
+| 15 | [Wait for goroutines to exit](15-wait-for-exit/README.md) | Implement |
+| 16 | [Run every task at once](16-run-all-tasks/README.md) | Implement |
+| 17 | [A sharded counter](17-sharded-counter/README.md) | Implement |
+| 18 | [A spin lock](18-spin-lock/README.md) | Implement |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 19 | [Deadlock](19-deadlock-is-detected/) | Predict |
-| 20 | [A round-robin scheduler](20-round-robin/) | Implement |
+| 19 | [Deadlock](19-deadlock-is-detected/README.md) | Predict |
+| 20 | [A round-robin scheduler](20-round-robin/README.md) | Implement |
 
 ## Running
 

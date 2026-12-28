@@ -13,36 +13,36 @@ There are two kinds of exercise:
 
 | # | Exercise | Type |
 |---|----------|------|
-| 01 | [Deferred calls run last in, first out](01-defer-lifo/) | Predict |
-| 02 | [Deferred arguments are evaluated at the defer](02-defer-args-evaluated/) | Predict |
-| 03 | [A deferred closure reads the variable when it runs](03-defer-closure-sees-final/) | Predict |
-| 05 | [Defers in a loop run when the function returns](05-defer-in-loop/) | Predict |
-| 08 | [Wrapping an error with %w](08-wrap-with-percent-w/) | Predict |
-| 11 | [A sentinel error for division by zero](11-divide-sentinel/) | Implement |
-| 12 | [Wrap errors with context](12-wrap-port-parse/) | Implement |
+| 01 | [Deferred calls run last in, first out](01-defer-lifo/README.md) | Predict |
+| 02 | [Deferred arguments are evaluated at the defer](02-defer-args-evaluated/README.md) | Predict |
+| 03 | [A deferred closure reads the variable when it runs](03-defer-closure-sees-final/README.md) | Predict |
+| 05 | [Defers in a loop run when the function returns](05-defer-in-loop/README.md) | Predict |
+| 08 | [Wrapping an error with %w](08-wrap-with-percent-w/README.md) | Predict |
+| 11 | [A sentinel error for division by zero](11-divide-sentinel/README.md) | Implement |
+| 12 | [Wrap errors with context](12-wrap-port-parse/README.md) | Implement |
 
 ### Medium
 
 | # | Exercise | Type |
 |---|----------|------|
-| 04 | [A deferred function can change a named result](04-defer-modifies-named-result/) | Predict |
-| 07 | [A panic runs the defers of every frame it passes](07-panic-runs-defers/) | Predict |
-| 09 | [Joining several errors](09-errors-join-output/) | Predict |
-| 10 | [Compare a wrapped error with errors.Is](10-sentinel-vs-wrapped-compare/) | Predict |
-| 13 | [Find a typed error with errors.As](13-validate-as/) | Implement |
-| 14 | [Close everything and join the errors](14-close-all-join/) | Implement |
-| 15 | [Turn a panic into an error](15-safe-call/) | Implement |
-| 16 | [A defer that logs entry and exit](16-enter-exit-log/) | Implement |
-| 17 | [A Must helper that panics on error](17-must-helper/) | Implement |
-| 18 | [Find the root cause of a wrapped error](18-root-cause/) | Implement |
+| 04 | [A deferred function can change a named result](04-defer-modifies-named-result/README.md) | Predict |
+| 07 | [A panic runs the defers of every frame it passes](07-panic-runs-defers/README.md) | Predict |
+| 09 | [Joining several errors](09-errors-join-output/README.md) | Predict |
+| 10 | [Compare a wrapped error with errors.Is](10-sentinel-vs-wrapped-compare/README.md) | Predict |
+| 13 | [Find a typed error with errors.As](13-validate-as/README.md) | Implement |
+| 14 | [Close everything and join the errors](14-close-all-join/README.md) | Implement |
+| 15 | [Turn a panic into an error](15-safe-call/README.md) | Implement |
+| 16 | [A defer that logs entry and exit](16-enter-exit-log/README.md) | Implement |
+| 17 | [A Must helper that panics on error](17-must-helper/README.md) | Implement |
+| 18 | [Find the root cause of a wrapped error](18-root-cause/README.md) | Implement |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 06 | [recover works only when called by the deferred function](06-recover-only-in-deferred-call/) | Predict |
-| 19 | [Keep going and report every error](19-parse-all/) | Implement |
-| 20 | [Match errors with a custom Is method](20-custom-is/) | Implement |
+| 06 | [recover works only when called by the deferred function](06-recover-only-in-deferred-call/README.md) | Predict |
+| 19 | [Keep going and report every error](19-parse-all/README.md) | Implement |
+| 20 | [Match errors with a custom Is method](20-custom-is/README.md) | Implement |
 
 ## Running
 

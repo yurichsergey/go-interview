@@ -13,36 +13,36 @@ There are two kinds of exercise:
 
 | # | Exercise | Type |
 |---|----------|------|
-| 01 | [Each closure keeps its own variable](01-closure-counter/) | Predict |
-| 02 | [A closure in a loop, with Go 1.22](02-loop-closure-per-iteration/) | Predict |
-| 03 | [A variable declared outside the loop is shared](03-shared-loop-variable/) | Predict |
-| 04 | [Calling a nil function value](04-nil-func-call/) | Predict |
-| 06 | [A variadic parameter with no arguments is nil](06-variadic-nil-vs-empty/) | Predict |
-| 11 | [Repeat a function with a closure](11-repeat-func/) | Implement |
-| 13 | [A counter that remembers its state](13-counter-generator/) | Implement |
-| 16 | [A variadic function with a required argument](16-min-variadic/) | Implement |
+| 01 | [Each closure keeps its own variable](01-closure-counter/README.md) | Predict |
+| 02 | [A closure in a loop, with Go 1.22](02-loop-closure-per-iteration/README.md) | Predict |
+| 03 | [A variable declared outside the loop is shared](03-shared-loop-variable/README.md) | Predict |
+| 04 | [Calling a nil function value](04-nil-func-call/README.md) | Predict |
+| 06 | [A variadic parameter with no arguments is nil](06-variadic-nil-vs-empty/README.md) | Predict |
+| 11 | [Repeat a function with a closure](11-repeat-func/README.md) | Implement |
+| 13 | [A counter that remembers its state](13-counter-generator/README.md) | Implement |
+| 16 | [A variadic function with a required argument](16-min-variadic/README.md) | Implement |
 
 ### Medium
 
 | # | Exercise | Type |
 |---|----------|------|
-| 05 | [Passing a slice with ... shares its array](05-variadic-shares-slice/) | Predict |
-| 07 | [Method expressions turn methods into functions](07-method-expression/) | Predict |
-| 08 | [The order of package initialisation](08-init-order/) | Predict |
-| 10 | [A map of functions as a dispatch table](10-func-map-dispatch/) | Predict |
-| 12 | [Compose functions in order](12-compose/) | Implement |
-| 14 | [Run a function only once](14-once-func/) | Implement |
-| 15 | [Memoize with a closure](15-memoize-int/) | Implement |
-| 18 | [Map and Filter with function parameters](18-map-filter-funcs/) | Implement |
-| 19 | [Retry a function that can fail](19-retry/) | Implement |
+| 05 | [Passing a slice with ... shares its array](05-variadic-shares-slice/README.md) | Predict |
+| 07 | [Method expressions turn methods into functions](07-method-expression/README.md) | Predict |
+| 08 | [The order of package initialisation](08-init-order/README.md) | Predict |
+| 10 | [A map of functions as a dispatch table](10-func-map-dispatch/README.md) | Predict |
+| 12 | [Compose functions in order](12-compose/README.md) | Implement |
+| 14 | [Run a function only once](14-once-func/README.md) | Implement |
+| 15 | [Memoize with a closure](15-memoize-int/README.md) | Implement |
+| 18 | [Map and Filter with function parameters](18-map-filter-funcs/README.md) | Implement |
+| 19 | [Retry a function that can fail](19-retry/README.md) | Implement |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 09 | [Counting calls with a memo](09-memo-fib-calls/) | Predict |
-| 17 | [Currying a three-argument function](17-curry3/) | Implement |
-| 20 | [Chain middleware around a handler](20-middleware-chain/) | Implement |
+| 09 | [Counting calls with a memo](09-memo-fib-calls/README.md) | Predict |
+| 17 | [Currying a three-argument function](17-curry3/README.md) | Implement |
+| 20 | [Chain middleware around a handler](20-middleware-chain/README.md) | Implement |
 
 ## Running
 

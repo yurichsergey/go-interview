@@ -15,36 +15,36 @@ There are two kinds of exercise:
 
 | # | Exercise | Type |
 |---|----------|------|
-| 01 | [Many goroutines, one mutex](01-mutex-exact-count/) | Predict |
-| 02 | [TryLock and RWMutex readers](02-try-lock-rwmutex/) | Predict |
-| 03 | [Atomic counter operations](03-atomic-counter-ops/) | Predict |
-| 04 | [Copying a locked mutex](04-copy-locked-mutex/) | Predict |
-| 05 | [A counter with a mutex](05-mutex-counter/) | Implement |
-| 06 | [Run only if the lock is free](06-try-with-lock/) | Implement |
-| 07 | [Replace a config with an atomic pointer](07-atomic-config-pointer/) | Implement |
-| 08 | [A read-mostly config store](08-config-store/) | Implement |
+| 01 | [Many goroutines, one mutex](01-mutex-exact-count/README.md) | Predict |
+| 02 | [TryLock and RWMutex readers](02-try-lock-rwmutex/README.md) | Predict |
+| 03 | [Atomic counter operations](03-atomic-counter-ops/README.md) | Predict |
+| 04 | [Copying a locked mutex](04-copy-locked-mutex/README.md) | Predict |
+| 05 | [A counter with a mutex](05-mutex-counter/README.md) | Implement |
+| 06 | [Run only if the lock is free](06-try-with-lock/README.md) | Implement |
+| 07 | [Replace a config with an atomic pointer](07-atomic-config-pointer/README.md) | Implement |
+| 08 | [A read-mostly config store](08-config-store/README.md) | Implement |
 
 ### Medium
 
 | # | Exercise | Type |
 |---|----------|------|
-| 09 | [Unlock with defer, even on panic](09-defer-unlock-on-panic/) | Predict |
-| 10 | [Unlocking an unlocked mutex is fatal](10-unlock-unlocked-is-fatal/) | Predict |
-| 11 | [Waiting on a sync.Cond](11-sync-cond-wait/) | Predict |
-| 12 | [atomic.Value keeps one type](12-atomic-value-type-mismatch/) | Predict |
-| 13 | [sync.Pool calls New when empty](13-pool-calls-new/) | Predict |
-| 14 | [Atomic maximum](14-atomic-max/) | Implement |
-| 15 | [A buffer pool](15-buffer-pool/) | Implement |
-| 16 | [A token-bucket rate limiter](16-rate-limiter/) | Implement |
-| 17 | [A cache that computes each key once](17-memo-cache/) | Implement |
-| 18 | [Transfer without deadlock](18-transfer-lock-order/) | Implement |
+| 09 | [Unlock with defer, even on panic](09-defer-unlock-on-panic/README.md) | Predict |
+| 10 | [Unlocking an unlocked mutex is fatal](10-unlock-unlocked-is-fatal/README.md) | Predict |
+| 11 | [Waiting on a sync.Cond](11-sync-cond-wait/README.md) | Predict |
+| 12 | [atomic.Value keeps one type](12-atomic-value-type-mismatch/README.md) | Predict |
+| 13 | [sync.Pool calls New when empty](13-pool-calls-new/README.md) | Predict |
+| 14 | [Atomic maximum](14-atomic-max/README.md) | Implement |
+| 15 | [A buffer pool](15-buffer-pool/README.md) | Implement |
+| 16 | [A token-bucket rate limiter](16-rate-limiter/README.md) | Implement |
+| 17 | [A cache that computes each key once](17-memo-cache/README.md) | Implement |
+| 18 | [Transfer without deadlock](18-transfer-lock-order/README.md) | Implement |
 
 ### Hard
 
 | # | Exercise | Type |
 |---|----------|------|
-| 19 | [Lock-order inversion](19-lock-order-inversion/) | Predict |
-| 20 | [A bounded queue](20-bounded-queue/) | Implement |
+| 19 | [Lock-order inversion](19-lock-order-inversion/README.md) | Predict |
+| 20 | [A bounded queue](20-bounded-queue/README.md) | Implement |
 
 ## Running
 
