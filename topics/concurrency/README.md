@@ -7,7 +7,7 @@ Exercises on concurrency in Go, organised by topic. Each chapter is its own fold
 | Chapter | Exercises | Status |
 |---------|-----------|--------|
 | [Goroutines](goroutines/) | 20 | Done |
-| Channels | — | To do |
+| [Channels](channels/) | 20 | Done |
 | WaitGroup | — | To do |
 | Context | — | To do |
 | Scheduler | — | To do |
